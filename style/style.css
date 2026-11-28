@@ -1,0 +1,40 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #172033;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+input,
+select,
+button {
+    font: inherit;
+}
+
+input,
+select {
+    min-height: 42px;
+    padding: 8px 10px;
+    border: 1px solid #cbd2dc;
+    border-radius: 4px;
+}
+
+button {
+    cursor: pointer;
+}
+
+.btn-submit {
+    min-height: 42px;
+    padding: 0 16px;
+    border: 0;
+    border-radius: 4px;
+    color: #ffffff;
+    background: #1769aa;
+}
+
+.btn-submit:hover {
+    background: #125487;
+}

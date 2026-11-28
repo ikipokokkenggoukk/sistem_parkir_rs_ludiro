@@ -1,0 +1,1 @@
+<aside class="dashboard-sidebar"><h2>Menu Petugas</h2><nav><a href="home.php">Beranda</a><span class="menu-group">Transaksi</span><a href="form_checkin.php">Transaksi Parkir</a><span class="menu-group">Data</span><a href="table_aktif.php">Kendaraan Aktif</a><a href="table_riwayat.php">Riwayat Transaksi</a><a class="menu-logout" href="../logout.php">Keluar</a></nav></aside>

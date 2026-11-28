@@ -1,0 +1,105 @@
+.home-page {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    padding: 0 24px;
+    background: #ffffff;
+}
+
+.home-header,
+.home-content {
+    width: min(100%, 960px);
+    margin: 0 auto;
+}
+
+.home-header {
+    display: flex;
+    min-height: 64px;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #dddddd;
+}
+
+.home-brand {
+    color: #222222;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.home-nav {
+    display: flex;
+    gap: 18px;
+}
+
+.home-nav-link {
+    color: #333333;
+    text-decoration: none;
+}
+
+.home-nav-link:hover {
+    text-decoration: underline;
+}
+
+.home-content {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    padding: 36px 0;
+}
+
+.welcome-text {
+    text-align: center;
+}
+
+.welcome-text h1 {
+    margin: 0 0 10px;
+    font-size: 30px;
+}
+
+.welcome-text p {
+    margin: 0;
+    color: #555555;
+}
+
+.login-panel {
+    width: min(100%, 420px);
+}
+
+.login-panel h1 {
+    margin: 0 0 8px;
+    font-size: 24px;
+}
+
+.login-intro {
+    margin: 0 0 20px;
+    color: #555555;
+}
+
+.form-field {
+    margin-bottom: 16px;
+}
+
+.form-field label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.login-panel .form-field {
+    width: 100%;
+}
+
+.login-panel .form-field input,
+.login-panel .form-field select {
+    width: 100%;
+}
+
+.login-panel .form-actions {
+    margin-top: 18px;
+}
+
+@media (max-width: 600px) {
+    .home-page {
+        padding: 0 16px;
+    }
+}

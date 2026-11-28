@@ -1,0 +1,1 @@
+<aside class="dashboard-sidebar"><h2>Menu Owner</h2><nav><a href="home.php">Beranda</a><span class="menu-group">Laporan</span><a href="table_laporan.php">Laporan Transaksi</a><a class="menu-logout" href="../logout.php">Keluar</a></nav></aside>
